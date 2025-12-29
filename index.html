@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title> Luyện Tập</title>
+</head>
+<body>
+<p>“What is the “official” name of JavaScript?</p>
+<input type="text" id="reply">
+<input type="button" onclick="Comfrim()" Value="Kiểm tra">
+<p id="result"></p>
+<script>
+    function Comfrim() {
+        let data=document.getElementById("reply").value;
+        let Kq = data.toLowerCase()
+        if (Kq =="ecmascript") {
+            document.getElementById("result").innerHTML=`${Kq} là câu trả lời đúng `;
+
+        }else
+        document.getElementById("result").innerHTML=`Bạn không biết ? đó là ECMAScript!`
+    }
+</script>
+
+</body>
+</html>
