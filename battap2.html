@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Luyen tap</title>
+</head>
+<body>
+<script>
+    let result = prompt("Ai đang ở đây ? ");
+    if (result === "Admin") {
+        let pass = prompt("Vui lòng nhập mật khẩu:")
+        if (pass === "Themaster") {
+            alert("Welcome!")
+        } else if (pass === null) {
+            alert("canceled")
+        } else {
+            alert("Sai mật khẩu")
+        }
+    } else if (result === null) {
+        alert("canceled")
+    } else {
+        alert("I don't know you")
+    }
+
+
+</script>
+
+</body>
+</html>
